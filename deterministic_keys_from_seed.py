@@ -1,5 +1,6 @@
 #dependency: pip install cryptography
 #example execution line: python .\deterministic_keys_from_seed.py
+# bash example: python ./deterministic_keys_from_seed.py
 import os
 from typing import Tuple
 

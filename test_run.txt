@@ -1,0 +1,318 @@
+$ python test_suite.py
+Found 7 videos. Starting pipeline...
+
+===================================================
+PROCESSING: IMG_4492.MOV
+===================================================
+--> Generating bitstream...
+SCRIPT STARTED
+Processing frame: 0
+Processing frame: 20
+Processing frame: 40
+Processing frame: 60
+Processing frame: 80
+Processing frame: 100
+Processing frame: 120
+Processing frame: 140
+Processing frame: 160
+Processing frame: 180
+Processing frame: 200
+Processing frame: 220
+Processing frame: 240
+Processing frame: 260
+Processing frame: 280
+Processing frame: 300
+Processing frame: 320
+Processing frame: 340
+Processing frame: 360
+Processing frame: 380
+Processing frame: 400
+Processing frame: 420
+Processing frame: 440
+Processing frame: 460
+Processing frame: 480
+Finished. Total frames: 495
+Wrote 99 frames of bits to: ./output/bits.txt
+--> Extracting seeds (SHA-256)...
+--- Processing ./output/bits.txt ---
+Extraction Complete.
+Valid Seeds Generated: 2988
+Dead/Duplicate Chunks Skipped: 144
+--> Running ENT test...
+    [ENT RESULT] Entropy = 7.997896 bits per byte.
+--> Running rngtest (FIPS 140-2)...
+    [RNGTEST] Success: 38 | Failures: 0
+--> Appending to Master Seed Pool...
+  Video IMG_4492.MOV complete.
+
+===================================================
+PROCESSING: IMG_4496.MOV
+===================================================
+--> Generating bitstream...
+SCRIPT STARTED
+Processing frame: 0
+Processing frame: 20
+Processing frame: 40
+Processing frame: 60
+Processing frame: 80
+Processing frame: 100
+Processing frame: 120
+Processing frame: 140
+Processing frame: 160
+Processing frame: 180
+Processing frame: 200
+Processing frame: 220
+Processing frame: 240
+Processing frame: 260
+Processing frame: 280
+Processing frame: 300
+Processing frame: 320
+Processing frame: 340
+Processing frame: 360
+Processing frame: 380
+Processing frame: 400
+Processing frame: 420
+Processing frame: 440
+Processing frame: 460
+Processing frame: 480
+Processing frame: 500
+Processing frame: 520
+Finished. Total frames: 538
+Wrote 108 frames of bits to: ./output/bits.txt
+--> Extracting seeds (SHA-256)...
+--- Processing ./output/bits.txt ---
+Extraction Complete.
+Valid Seeds Generated: 3417
+Dead/Duplicate Chunks Skipped: 0
+--> Running ENT test...
+    [ENT RESULT] Entropy = 7.994536 bits per byte.
+--> Running rngtest (FIPS 140-2)...
+    [RNGTEST] Success: 43 | Failures: 0
+--> Appending to Master Seed Pool...
+  Video IMG_4496.MOV complete.
+
+===================================================
+PROCESSING: IMG_4497.MOV
+===================================================
+--> Generating bitstream...
+SCRIPT STARTED
+Processing frame: 0
+Processing frame: 20
+Processing frame: 40
+Processing frame: 60
+Processing frame: 80
+Processing frame: 100
+Processing frame: 120
+Processing frame: 140
+Processing frame: 160
+Processing frame: 180
+Processing frame: 200
+Processing frame: 220
+Processing frame: 240
+Processing frame: 260
+Processing frame: 280
+Processing frame: 300
+Processing frame: 320
+Processing frame: 340
+Processing frame: 360
+Finished. Total frames: 380
+Wrote 76 frames of bits to: ./output/bits.txt
+--> Extracting seeds (SHA-256)...
+--- Processing ./output/bits.txt ---
+Extraction Complete.
+Valid Seeds Generated: 2404
+Dead/Duplicate Chunks Skipped: 0
+--> Running ENT test...
+    [ENT RESULT] Entropy = 7.995185 bits per byte.
+--> Running rngtest (FIPS 140-2)...
+    [RNGTEST] Success: 30 | Failures: 0
+--> Appending to Master Seed Pool...
+  Video IMG_4497.MOV complete.
+
+===================================================
+PROCESSING: IMG_4493.MOV
+===================================================
+--> Generating bitstream...
+SCRIPT STARTED
+Processing frame: 0
+Processing frame: 20
+Processing frame: 40
+Processing frame: 60
+Processing frame: 80
+Processing frame: 100
+Processing frame: 120
+Processing frame: 140
+Processing frame: 160
+Processing frame: 180
+Processing frame: 200
+Processing frame: 220
+Processing frame: 240
+Processing frame: 260
+Processing frame: 280
+Processing frame: 300
+Processing frame: 320
+Processing frame: 340
+Processing frame: 360
+Finished. Total frames: 363
+Wrote 73 frames of bits to: ./output/bits.txt
+--> Extracting seeds (SHA-256)...
+--- Processing ./output/bits.txt ---
+Extraction Complete.
+Valid Seeds Generated: 2137
+Dead/Duplicate Chunks Skipped: 172
+--> Running ENT test...
+    [ENT RESULT] Entropy = 7.996868 bits per byte.
+--> Running rngtest (FIPS 140-2)...
+    [RNGTEST] Success: 27 | Failures: 0
+--> Appending to Master Seed Pool...
+  Video IMG_4493.MOV complete.
+
+===================================================
+PROCESSING: IMG_4495.MOV
+===================================================
+--> Generating bitstream...
+SCRIPT STARTED
+Processing frame: 0
+Processing frame: 20
+Processing frame: 40
+Processing frame: 60
+Processing frame: 80
+Processing frame: 100
+Processing frame: 120
+Processing frame: 140
+Processing frame: 160
+Processing frame: 180
+Processing frame: 200
+Processing frame: 220
+Processing frame: 240
+Processing frame: 260
+Processing frame: 280
+Processing frame: 300
+Processing frame: 320
+Processing frame: 340
+Processing frame: 360
+Processing frame: 380
+Processing frame: 400
+Processing frame: 420
+Processing frame: 440
+Finished. Total frames: 450
+Wrote 90 frames of bits to: ./output/bits.txt
+--> Extracting seeds (SHA-256)...
+--- Processing ./output/bits.txt ---
+Extraction Complete.
+Valid Seeds Generated: 2551
+Dead/Duplicate Chunks Skipped: 296
+--> Running ENT test...
+    [ENT RESULT] Entropy = 7.997936 bits per byte.
+--> Running rngtest (FIPS 140-2)...
+    [RNGTEST] Success: 32 | Failures: 0
+--> Appending to Master Seed Pool...
+  Video IMG_4495.MOV complete.
+
+===================================================
+PROCESSING: IMG_4498.MOV
+===================================================
+--> Generating bitstream...
+SCRIPT STARTED
+Processing frame: 0
+Processing frame: 20
+Processing frame: 40
+Processing frame: 60
+Processing frame: 80
+Processing frame: 100
+Processing frame: 120
+Processing frame: 140
+Processing frame: 160
+Processing frame: 180
+Processing frame: 200
+Processing frame: 220
+Processing frame: 240
+Processing frame: 260
+Processing frame: 280
+Processing frame: 300
+Processing frame: 320
+Processing frame: 340
+Processing frame: 360
+Processing frame: 380
+Processing frame: 400
+Processing frame: 420
+Processing frame: 440
+Processing frame: 460
+Processing frame: 480
+Processing frame: 500
+Processing frame: 520
+Processing frame: 540
+Processing frame: 560
+Finished. Total frames: 572
+Wrote 115 frames of bits to: ./output/bits.txt
+--> Extracting seeds (SHA-256)...
+--- Processing ./output/bits.txt ---
+Extraction Complete.
+Valid Seeds Generated: 3638
+Dead/Duplicate Chunks Skipped: 0
+--> Running ENT test...
+    [ENT RESULT] Entropy = 7.992176 bits per byte.
+--> Running rngtest (FIPS 140-2)...
+    [RNGTEST] Success: 46 | Failures: 0
+--> Appending to Master Seed Pool...
+  Video IMG_4498.MOV complete.
+
+===================================================
+PROCESSING: IMG_4494.MOV
+===================================================
+--> Generating bitstream...
+SCRIPT STARTED
+Processing frame: 0
+Processing frame: 20
+Processing frame: 40
+Processing frame: 60
+Processing frame: 80
+Processing frame: 100
+Processing frame: 120
+Processing frame: 140
+Processing frame: 160
+Processing frame: 180
+Processing frame: 200
+Processing frame: 220
+Processing frame: 240
+Processing frame: 260
+Processing frame: 280
+Processing frame: 300
+Processing frame: 320
+Processing frame: 340
+Processing frame: 360
+Processing frame: 380
+Processing frame: 400
+Processing frame: 420
+Processing frame: 440
+Finished. Total frames: 449
+Wrote 90 frames of bits to: ./output/bits.txt
+--> Extracting seeds (SHA-256)...
+--- Processing ./output/bits.txt ---
+Extraction Complete.
+Valid Seeds Generated: 2605
+Dead/Duplicate Chunks Skipped: 242
+--> Running ENT test...
+    [ENT RESULT] Entropy = 7.997860 bits per byte.
+--> Running rngtest (FIPS 140-2)...
+    [RNGTEST] Success: 33 | Failures: 0
+--> Appending to Master Seed Pool...
+  Video IMG_4494.MOV complete.
+
+===================================================
+PIPELINE FINISHED
+Global Combined Output: ./output/master_seed.bin
+===================================================
+running Final Stats on MASTER POOL:
+Entropy = 7.998701 bits per byte.
+
+Optimum compression would reduce the size
+of this 631680 byte file by 0 percent.
+
+Chi square distribution for 631680 samples is 1138.61, and randomly
+would exceed this value less than 0.01 percent of the times.
+
+Arithmetic mean value of data bytes is 127.6193 (127.5 = random).
+Monte Carlo value for Pi is 3.152697568 (error 0.35 percent).
+Serial correlation coefficient is -0.001968 (totally uncorrelated = 0.0).
+

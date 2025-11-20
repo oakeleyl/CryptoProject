@@ -1,5 +1,6 @@
 # dependencies: pip install opencv-python numpy
 # example execution line: python .\video_to_bits.py input\IMG_4492.MOV output\bits.txt --threshold 0.5 --scale 0.25 --frame-step 5
+# bash example: python ./video_to_bits.py input/IMG_4492.MOV output/bits.txt --threshold 0.5 --scale 0.25 --frame-step 5
 import cv2
 print("SCRIPT STARTED")
 import numpy as np
