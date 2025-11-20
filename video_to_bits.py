@@ -28,26 +28,38 @@ def video_to_binary(
     cap = cv2.VideoCapture(input_path)
     if not cap.isOpened():
         raise RuntimeError(f"Could not open video file: {input_path}")
+    
+    # Calculate Segment Boundaries (30% to 50%) to ignore dead space
+    total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+    start_frame = int(total_frames * 0.30)
+    end_frame = int(total_frames * 0.50)
+
+    print(f"Total Frames: {total_frames}")
+
+    # Jump directly to the start frame
+    cap.set(cv2.CAP_PROP_POS_FRAMES, start_frame)
 
     # Ensure output directory exists
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
 
     frame_bits = []
-    frame_index = 0
-    frame_counter = 0
+    current_frame_idx = start_frame
+    processed_count = 0
 
     while True:
         ret, frame = cap.read()
-        if not ret:
-            print("Finished. Total frames:", frame_counter)
-            break  # end of video
-        if frame_counter % 20 == 0:
-            print("Processing frame:", frame_counter)
-        frame_counter +=1
+
+        if not ret or current_frame_idx >= end_frame:
+            print("Finished.")
+            break
+
+        if current_frame_idx % 20 == 0:
+            print(f"Processing frame: {current_frame_idx}")
 
         # Skip frames to reduce data size if requested
-        if frame_index % frame_step != 0:
-            frame_index += 1
+        if processed_count % frame_step != 0:
+            current_frame_idx += 1
+            processed_count += 1
             continue
 
         # Convert BGR -> grayscale
@@ -71,7 +83,7 @@ def video_to_binary(
         bits_str = "".join(bits_array.flatten().astype(str))
 
         frame_bits.append(bits_str)
-        frame_index += 1
+        processed_count += 1
 
     cap.release()
 
